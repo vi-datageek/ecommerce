@@ -47,12 +47,12 @@ public class OrderController {
                 .getOrdersByCustomerId(customerId);
     }
 
-    @PatchMapping("/cancel/{orderId}")
-    public Order cancelOrder(
-            @PathVariable Long orderId) {
-
-        return orderService.cancelOrder(orderId);
-
-    }
+//    @PatchMapping("/cancel/{orderId}")
+//    public Order cancelOrder(
+//            @PathVariable Long orderId) {
+//
+//        return orderService.cancelOrder(orderId);
+//
+//    }
 
 }
