@@ -20,8 +20,9 @@ public class CustomerController {
     }
 
     @PostMapping("/create")
-    public Customer createCustomer(
+    public Customer createFreshCustomer(
             @RequestBody Customer customer) {
+        System.out.println(customer);
 
         return customerService.createCustomer(customer);
     }
